@@ -1,0 +1,1 @@
+# The official documentation is available at [https://essentialsxgui.mistivia.fr/docs](https://essentialsxgui.mistivia.fr/docs).
